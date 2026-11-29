@@ -9,14 +9,14 @@ Biegeish #DDD9D5
 */
 /* GLOBAL (base) MOBILE FIRST */
 body {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     background-color: #DDD9D5;
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     display: grid;
 }
 #header, #nav, #footer {
-    grid-column: 1 / -1;
+    grid-column: 1/-1;
 }
 header {
     background-color:#91B7D9;
@@ -94,8 +94,8 @@ main a:hover {
 
 img {
      display: block;
-    width: 75%;
-    max-width: 400px;
+    width: 100%;
+    max-width: 600px;
     height: auto;
     margin: 0 auto;
 }
@@ -158,7 +158,7 @@ footer {
 /* ===== Media Query (Medium) ===== */
     @media screen and (min-width: 800px) {
         body {
-            grid-template-columns: 1fr 300px;
+            grid-template-columns: 1fr;
         }
         header, nav, footer {
             grid-column: 1/-1;
