@@ -152,7 +152,16 @@ a:hover {
     color:#DDD9D5;
     background-color:#1755A6;
 }
-
+iframe {
+    max-width: 100%;
+    border: 0;
+}
+iframe {
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+    border: 0;
+}
 footer {
     background-color: #91B7D9;
     text-align: center;
