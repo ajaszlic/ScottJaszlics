@@ -57,7 +57,8 @@ nav ul {
 }
 
 nav a {
-    color: black;
+    color: #6A9AD9
+    ;
     flex: 1;
     text-decoration: none;
     padding: 1rem;
