@@ -113,7 +113,11 @@ img {
 }
 h2 {
     text-align: center;
-    margin-top: 0;
+    margin-top: 2rem;
+    border-left: 4px solid  #0339A6;
+    border-right: 4px solid  #0339A6; 
+    border-top: 4px solid  #0339A6;
+    border-bottom: 4px solid  #0339A6; 
 }
 #contact {
     background-color: #6A9AD9;
